@@ -1,0 +1,31 @@
+*.pyd
+.pytest_cache/
+__pycache__/
+*.py[cod]
+
+# Build
+build/
+dist/
+
+# Virtual environments
+.env
+.venv
+venv/
+ENV/
+
+# Downloaded model (created automatically on first run)
+assets/face_landmarker.task
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# IDE/editor
+.vscode/
+.idea/
+*.code-workspace
+
+# Logs
+logs/
+*.log
